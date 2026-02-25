@@ -1,0 +1,17 @@
+body {
+    background-color: #008080; /* WinXP zelená */
+    display: flex;
+    justify-content: center; /* zarovnání vodorvně */
+    align-items: center;     /* zarovnání svisle */
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'MS Sans Serif', sans-serif;
+}
+
+
+.window {             /* úprava pro telefony */
+    width: 100%;
+    max-width: 600px; 
+    margin: 10px;     
+}
+

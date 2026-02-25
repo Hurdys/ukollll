@@ -1,0 +1,44 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vychlebávač</title>
+    <link rel="stylesheet" href="https://unpkg.com/xp.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="window" style="width: 430px">
+  <div class="title-bar">
+    <div class="title-bar-text">Nejlepší vychlebávač !!!</div>
+    <div class="title-bar-controls">
+      <button aria-label="Minimize"></button>
+      <button aria-label="Maximize"></button>
+      <button aria-label="Close"></button>
+    </div>
+  </div>
+
+<div class="window-body">
+  <menu role="tablist">
+    <button aria-selected="true">vypátrávač</button>
+  </menu>
+  
+  <article role="tabpanel">
+      <fieldset>
+        <legend>co že chcu hledat?</legend>
+        <div class="field-row">
+          <label for="text21">Text zde –></label>
+          <input id="text21" name="query" type="text" />
+        </div> </fieldset>
+
+      <section class="field-row">
+        <button onclick="window.location.href='vysledky.html'">Hledej</button><span>𓀐𓂸</span>
+    </form>
+  </article>
+
+  <section class="field-row" style="justify-content: flex-end">
+    <small style="margin-right: 10px;">tohle vpravo nic nedela</small>
+    <button>OK</button>
+    <button>Cancel</button>
+  </section>
+</div>
+</body>
